@@ -1,3 +1,0 @@
-# About Reconstructibility Analysis (RA)
-
-
